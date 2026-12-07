@@ -1,4 +1,5 @@
-# Recipe Box API
+Course note: This is Amanda's copy of the recipe-box API, used for learning authentication and authorization.
+
 
 A small, working Flask + SQLite API for keeping recipes. Full CRUD, clean
 status codes - and **no authentication at all**. Anyone who can reach it can
